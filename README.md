@@ -71,6 +71,7 @@ If this extension is useful to you, you can sponsor the work via [GitHub Sponsor
 
 ## Links
 
+- [Discuss](https://discuss.flarum.org/d/40809)
 - [Packagist](https://packagist.org/packages/datlechin/flarum-katex)
 - [GitHub](https://github.com/datlechin/flarum-katex)
 - [Report an issue](https://github.com/datlechin/flarum-katex/issues)
